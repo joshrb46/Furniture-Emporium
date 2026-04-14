@@ -1,0 +1,38 @@
+h1 {
+  font-size: 48pt;
+  color: black;
+}
+h2 {
+  font-size: 36pt;
+  color: black;
+}
+p {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 18pt;
+  color: black;
+}
+body {
+  background-color: white;
+}
+.furniture {
+  background-color: wheat;
+  margin: 1;
+  padding: 1;
+}
+.furniture .add_to_cart {
+  background: greenyellow;
+  margin: 20px;
+  padding: 10px;
+}
+.furniture .info {
+  font-family: "Times New Roman", Times, serif;
+  color: black;
+  font-size: 20pt;
+}
+.furniture .price {
+  color: rgb(0, 137, 0);
+  font-size: 32pt;
+}
+.furniture .add_to_cart:hover {
+  cursor: pointer;
+}
